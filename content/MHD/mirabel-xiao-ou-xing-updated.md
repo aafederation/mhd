@@ -1,4 +1,5 @@
 +++
+aliases = [ "/mhd/mirabel_xiao-ou_xing_updated/" ]
 draft = false
 org = "Mirabel Xiao-Ou Xing"
 highlight = false

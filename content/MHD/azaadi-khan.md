@@ -1,4 +1,5 @@
 +++
+aliases = [ "/mhd/azaadi_khan/" ]
 draft = true
 org = "Azaadi Khan"
 highlight = false

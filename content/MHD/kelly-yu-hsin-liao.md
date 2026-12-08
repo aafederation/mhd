@@ -1,4 +1,5 @@
 +++
+aliases = [ "/mhd/kelly_yu-hsin_liao/" ]
 draft = false
 org = "Kelly Yu-Hsin Liao"
 highlight = false

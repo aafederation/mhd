@@ -1,4 +1,5 @@
 +++
+aliases = [ "/mhd/ivy_chim_updated/" ]
 draft = false
 org = "Ivy Chim"
 highlight = false

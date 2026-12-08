@@ -1,4 +1,5 @@
 +++
+aliases = [ "/mhd/kanako_okuda/" ]
 draft = false
 org = "Kanako Okuda"
 highlight = false

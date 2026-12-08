@@ -1,4 +1,5 @@
 +++
+aliases = [ "/mhd/shoshanna_inoue_rome_updated/" ]
 draft = false
 org = "Shoshanna Inoue Rome "
 highlight = false

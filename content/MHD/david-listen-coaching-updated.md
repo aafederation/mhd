@@ -1,4 +1,5 @@
 +++
+aliases = [ "/mhd/david_listen_coaching_updated/" ]
 draft = false
 org = "David Listen"
 highlight = false

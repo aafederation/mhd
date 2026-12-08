@@ -1,4 +1,5 @@
 +++
+aliases = [ "/mhd/michelle_nguyen/" ]
 draft = false
 org = "Michelle Nguyen"
 highlight = false

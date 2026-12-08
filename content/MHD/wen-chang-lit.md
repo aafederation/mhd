@@ -1,4 +1,5 @@
 +++
+aliases = [ "/mhd/wen_chang-lit/" ]
 draft = false
 org = "Wen Chang-Lit"
 highlight = false

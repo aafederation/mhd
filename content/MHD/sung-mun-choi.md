@@ -1,4 +1,5 @@
 +++
+aliases = [ "/mhd/sung-mun_choi/" ]
 draft = false
 org = "Sung-Mun Choi"
 highlight = false

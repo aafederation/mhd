@@ -1,4 +1,5 @@
 +++
+aliases = [ "/mhd/grace_huntley_updated/" ]
 draft = false
 org = "Grace Huntley"
 highlight = false

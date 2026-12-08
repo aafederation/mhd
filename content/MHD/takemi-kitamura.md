@@ -1,4 +1,5 @@
 +++
+aliases = [ "/mhd/takemi_kitamura/" ]
 draft = false
 org = "Takemi Kitamura"
 highlight = false

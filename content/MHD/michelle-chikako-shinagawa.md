@@ -1,4 +1,5 @@
 +++
+aliases = [ "/mhd/michelle_chikako_shinagawa/" ]
 draft = false
 org = "Purple Fish Healing"
 highlight = false
