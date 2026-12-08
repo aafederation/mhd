@@ -84,13 +84,17 @@ export default defineConfig({
         ui: {
           filename: {
             // Tina only accepts filenames matching [a-zA-Z0-9-_./]
-            slugify: (values) =>
-              (values?.org || "")
+            slugify: (values) => {
+              const slug = (values?.org || "")
                 .normalize("NFKD")
-                .replace(/[̀-ͯ]/g, "")
+                .replace(/[\u0300-\u036f]/g, "")
                 .toLowerCase()
                 .replace(/[^a-z0-9]+/g, "-")
-                .replace(/^-+|-+$/g, ""),
+                .replace(/^-+|-+$/g, "");
+              // An empty slug yields "content/MHD/.md", which the "**/*" match
+              // glob skips as a dotfile and the create form crashes.
+              return (slug || undefined) as string;
+            },
           },
         },
         fields: [
