@@ -81,6 +81,18 @@ export default defineConfig({
         match: {
           include: "**/*",
         },
+        ui: {
+          filename: {
+            // Tina only accepts filenames matching [a-zA-Z0-9-_./]
+            slugify: (values) =>
+              (values?.org || "")
+                .normalize("NFKD")
+                .replace(/[̀-ͯ]/g, "")
+                .toLowerCase()
+                .replace(/[^a-z0-9]+/g, "-")
+                .replace(/^-+|-+$/g, ""),
+          },
+        },
         fields: [
           {
             type: "rich-text",
